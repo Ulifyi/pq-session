@@ -1,0 +1,21 @@
+[package]
+name = "pq-session"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93.1"
+description = "Pinned, one-to-one PQXDH and Triple Ratchet sessions using libsignal"
+license = "AGPL-3.0-only"
+publish = false
+
+[dependencies]
+async-trait = "0.1"
+libsignal-protocol = { git = "https://github.com/signalapp/libsignal.git", rev = "ed4fb2a9f2d5b531db2bc16ecf047533aad185f1" }
+rand = "0.9"
+thiserror = "2"
+
+[dev-dependencies]
+futures-executor = "0.3"
+
+[profile.dev]
+debug = 0
+incremental = false
